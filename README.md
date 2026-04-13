@@ -73,19 +73,5 @@ A comprehensive healthcare platform for elderly users featuring:
 
 ---
 
-# 🐳 Docker Quick Start:
-
-```bash
-# Pull image
-docker pull truongvuminhvan/demo-springboot:latest
-
-# Run container
-docker run -d -p 8080:8080 --name demo-springboot truongvuminhvan/demo-springboot
-
-# Open browser
-# http://localhost:8080
-```
-
----
 
 [![](https://visitcount.itsvg.in/api?id=TruongVuMinhVan&icon=0&color=12)](https://visitcount.itsvg.in)
